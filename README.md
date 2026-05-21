@@ -1,6 +1,6 @@
 # Mein erstes Projekt
 
-Willkommen! Dieses Projekt ist ein Lern-Repossitory für Git und GitHub.
+Willkommen! Dieses Projekt ist ein Lern-Repository für Git und GitHub.
 
 ## Was dieses Projekt macht
 
@@ -16,4 +16,4 @@ python hello.py
 
 ## Mitwirken
 
-Alle Beiträge sind herzlich wilkommen!
+Alle Beiträge sind herzlich willkommen!
